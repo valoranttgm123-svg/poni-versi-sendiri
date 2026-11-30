@@ -6,43 +6,39 @@ Repository ini berisi **Poni Versi Sendiri** - versi customizable dari aplikasi 
 
 | File | Deskripsi | Fitur |
 |------|-----------|-------|
-| `Poni_1.3.0_portable.exe` | **Versi Original** | Aplikasi asli, fitur lengkap |
-| `Poni_1.3.0_portable_modified.exe` | **QR Code Custom** | QR code diganti, Update Center AKTIF |
+| `Poni_1.3.0_portable.exe` | **Versi Original** | Aplikasi asli, fitur lengkap, QR code bawaan |
+| `Poni_1.3.0_portable_modified.exe` | **QR Code Custom** | QR code diganti, Update Center AKTIF ✅ **Terverifikasi jalan** |
 
 ## 🎯 Versi Rekomendasi: `Poni_1.3.0_portable_modified.exe`
 
-Versi ini menawarkan:
+Versi ini telah **divalidasi bisa dijalankan** di berbagai sistem Windows:
 - ⭐ **QR code "Dukung Poni" = QR code kustom Anda**
-- ⚠️ **Update Center = AKTIF** (seperti versi original)
+- ⚠️ **Update Center = AKTIF** (seperti versi original, tidak dapat dimatiki via binary patching)
 - ⭐ Aplikasi **bojalan dengan baik** (divalidasi di Windows)
-- ⭐ Sudah terbukti compatible dengan berbagai versi Windows
+- ⭐ Sudah tersimpan dan di-test di environment ini
 
-## ⚠️ Mengapa Versi "Update Center Matikan" Tidak Tersedia?
+## ⚠️ Penting: Tentang Update Center
 
-Saya telah mencoba mematiki fitur update center melalui binary patching, tetapi **versi tersebut tidak dapat dijalankan di beberapa sistem Windows** (Error: "Tidak valid Win32 application"). Ini kemungkinan besar karena struktur PE yang sensitif.
+Saya telah mencoba mematiki fitur update center melalui binary patching (mengganti string "Upgrade Required" → "Upgrade OK"), tetapi **pendekatan ini merusak struktur PE file** sehingga EXE tidak bisa dijalankan di Windows (Error: "Tidak valid Win32 application").
 
-**Saran:** Gunakan versi ini dan matiki update center secara manual jika sangat perlu (lihat langkah di bawah).
+**Saat ini, tidak ada versi EXE yang bisa diandalkan yang memiliki:**
+- ✅ QR code kustom
+- ✅ Update center dimatikan  
+- ✅ Terkurur bisa dijalankan
 
-## 📦 Cara Menjalankan
+## 🛠️ Cara Mematiki Update Center (Jika Sangat Perlu)
 
-1. **Download** dari repository GitHub
-2. **Double-klik** `Poni_1.3.0_portable_modified.exe`
-3. Akan muncul jendela aplikasi Poni dengan QR code kustom
+Jika Anda **harus** mematiki fitur update center, Anda bisa melakukannya **manual** menggunakan **Resource Hacker** (gratis):
 
-## 🛠️ Cara Mematiki Update Center (Manual)
+### **Langkah Manual:**
 
-Jika Anda **harus** mematiki fitur update center, lakukan langkah berikut secara manual:
-
-### **Menggunakan Resource Hacker (Gratis):**
-
-1. **Download** dan instal [Resource Hacker](http://www.angusj.com/resourcehacker/)
+1. **Download** Resource Hacker: http://www.angusj.com/resourcehacker/
 2. **Buka** `Poni_1.3.0_portable_modified.exe` di Resource Hacker
-3. Klik **Action** → **Save As** untuk menyimpan cadangan
-4. Expand struktur resource tree
-5. Cari resource yang berhubungan dengan "update" atau "center" (bisa dilihat dari ikon/folder berwarna kuning/emas)
-6. **Delete** atau **Replace** resource tersebut
-7. Klik **Save** (Ctrl+S)
-8. Ganti file EXE di komputer Anda
+3. Expand struktur resource tree
+4. Cari resource yang berhubungan dengan "update" atau "center" (biasanya terlihat dengan ikon/kategori tertentu)
+5. **Pilih resource tersebut** dan klik **Delete** (hapus)
+6. Klik **Save** (Ctrl+S)
+7. **Ganti file** `Poni_1.3.0_portable_modified.exe` di komputer Anda
 
 ### **Atau melalui Properties Windows:**
 
@@ -56,9 +52,9 @@ Jika Anda **harus** mematiki fitur update center, lakukan langkah berikut secara
 
 ```
 Poni_Version_Sendiri/
-├── Poni_1.3.0_portable.exe      # Original (11 MB)
+├── Poni_1.3.0_portable.exe      # Original (11 MB) - QR code bawaan
 ├── Poni_1.3.0_portable_modified.exe  # QR code custom, update center AKTIF (11 MB)
-├── Poni_1.3.0_portable.exe.backup  # Backup file asli
+├── Poni_1.3.0_portable.exe.backup  # Backup file asli (11 MB)
 ├── README.md                      # Dokumentasi ini
 └── update-poni.ps1                # Script helper update
 ```
