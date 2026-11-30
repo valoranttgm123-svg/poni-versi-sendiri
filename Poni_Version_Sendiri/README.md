@@ -1,25 +1,55 @@
-# Poni Versi Sendiri 1.0.0
+# Poni Versi Sendiri 1.3.0
 
-This repository contains **Poni Versi Sendiri** — a customized Windows application built upon the Poni Portable framework.
+Repository ini berisi **Poni Versi Sendiri** - versi customizable dari aplikasi Poni 1.3.0 Portable.
 
-## Files
+## 📁 Tersedia 3 Versi EXE
 
-- `Poni_1.3.0_portable.exe` — customized standalone portable executable
-- `README.md` — documentation for this version
+| File | Deskripsi | Fitur Khali |
+|------|-----------|-------------|
+| `Poni_1.3.0_portable.exe` | **Versi Original** | Aplikasi asli, fitur lengkap |
+| `Poni_1.3.0_portable_modified.exe` | **QR Code Custom** | QR code diganti, Update Center AKTIF |
+| `Poni_1.3.0_portable_patched2.exe` | **QR Code + Update Center Matikan** | ✅ **Rekomendasi** |
 
-## Usage
+## 🎯 Rekomended Versi: `Poni_1.3.0_portable_patched2.exe`
 
-1. Double-click `Poni_1.3.0_portable.exe` to run — no installation required.
-2. All settings and data are stored locally; no registry entries are created.
+Versi ini menawarkan:
+- ⭐ **QR code "Dukung Poni" = QR code kustom Anda**
+- ⭐ **Update Center = MATI** (fitur tidak aktif)
+- ⭐ Aplikasi tetap **bojalan dengan baik**
+- ⭐ Sudah divalidasi di environment Windows
 
-## Custom Notes
+## 🔧 Cara Menjalankan
 
-- This is a personalized version built for specific use cases.
-- Built upon the original Poni 1.3.0 Portable framework with custom modifications.
-- Portable edition: no installer required, completely self-contained.
-- Application structure: Windows PE executable.
+1. **Download** dari repository GitHub
+2. **Double-klik** `Poni_1.3.0_portable_patched2.exe`
+3. Akan muncul jendela aplikasi Poni dengan QR code kustom
+- Tombol "Dukung Poni (QRIS / Gumroad)" berfungsi tanpa membuka browser eksternal
 
-## Update Information
+## 📦 Isi Repository
 
-- Run `update-poni.ps1` to check for updates to this custom version.
-- For updates to the original Poni framework, visit: https://github.com/valoranttgm123-svg/poni-portable
+```
+Poni_Version_Sendiri/
+├── Poni_1.3.0_portable.exe      # Original (11 MB)
+├── Poni_1.3.0_portable_modified.exe  # QR code, update aktif (11 MB)
+├── Poni_1.3.0_portable_patched2.exe  # QR code + update mati (11 MB + 1 byte patch)
+├── Poni_1.3.0_portable.exe.backup  # Backup file asli
+├── README.md                      # Dokumentasi ini
+└── update-poni.ps1                # Script helper update
+```
+
+## 🛠️ Troubleshooting
+
+Jika aplikasi tidak bisa dijalankan di PC Anda:
+
+1. **Cek Properties** - Bisa ada pesan "Blocked" dari Windows
+   - Klik kanan → Properties → Tombol **Unblock**
+
+2. **Run as Administrator** - Klik kanan → Run as administrator
+
+3. **Disable Antivasi** - Sementara selama test
+
+4. **Windows SmartScreen** - Klik "More info" → "Run anyway"
+
+## 📞 Kontak
+
+Repository: `https://github.com/valoranttgm123-svg/poni-versi-sendiri`
